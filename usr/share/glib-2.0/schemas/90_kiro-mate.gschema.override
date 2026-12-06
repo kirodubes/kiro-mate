@@ -1,2 +1,7 @@
 [org.mate.background]
 picture-filename='/usr/share/backgrounds/kiro/kiro-wallpaper.jpg'
+
+# Kiro: alacritty is the terminal on every Kiro desktop (ctrl + alt + t, "Open in Terminal")
+[org.mate.applications-terminal]
+exec='alacritty'
+exec-arg='-e'
