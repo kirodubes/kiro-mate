@@ -9,8 +9,9 @@ All notable changes to **kiro-mate** are documented here. Dates are `YYYY.MM.DD`
   ctrl + alt + t key itself comes from kiro-mate-keybindings.
 
 ### Technical Details
+- README.md and CLAUDE.md added (the repo had no markdown scaffold).
 - `usr/share/glib-2.0/schemas/90_kiro-mate.gschema.override`: `[org.mate.applications-terminal]` exec `alacritty`, exec-arg `-e`. Compiled
   against the real MATE schemas with `glib-compile-schemas --strict`; ctrl + alt + t tested on a Belgian-layout box.
 
 ### Files Modified
-- `usr/share/glib-2.0/schemas/90_kiro-mate.gschema.override`, CHANGELOG.md (new)
+- `usr/share/glib-2.0/schemas/90_kiro-mate.gschema.override`, CHANGELOG.md, README.md and CLAUDE.md (new)
